@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix - 현재 상영 중인 영화</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-content">
+            <h1 class="logo">YUNFLIX</h1>
+            <nav class="nav">
+                <a href="#" class="nav-link active">홈</a>
+                <a href="#" class="nav-link">영화</a>
+                <a href="#" class="nav-link">시리즈</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero-section">
+            <h2 class="section-title">현재 상영 중인 영화</h2>
+            <div class="movies-container" id="moviesContainer">
+                <div class="loading">영화를 불러오는 중...</div>
+            </div>
+        </section>
+
+        <section class="hero-section">
+            <h2 class="section-title">TV 드라마</h2>
+            <div class="drama-container" id="dramaContainer">
+                <div class="loading">드라마를 불러오는 중...</div>
+            </div>
+        </section>
+
+        <section class="hero-section">
+            <h2 class="section-title">인기 시리즈</h2>
+            <div class="tabs">
+                <button class="tab-button active" data-tab="international">해외시리즈</button>
+                <button class="tab-button" data-tab="korean">한국시리즈</button>
+            </div>
+            <div class="series-container" id="seriesContainer">
+                <div class="loading">시리즈를 불러오는 중...</div>
+            </div>
+        </section>
+
+        <section class="signup-section">
+            <div class="signup-content">
+                <h2 class="signup-title">시청할 콘텐츠는 무궁무진합니다.</h2>
+                <p class="signup-description">
+                    윤플릭스는 장편 영화, 다큐멘터리, 시리즈, 애니메이션, 각종 상을 수상한 윤플릭스 오리지널 등 수많은 콘텐츠를 확보하고 있습니다. 마음에 드는 콘텐츠를 원하는 시간에 원하는 만큼 시청하세요.
+                </p>
+                <a href="signup.html" class="signup-button">지금 가입하기</a>
+            </div>
+        </section>
+    </main>
+
+    <!-- 시즌 정보 모달 -->
+    <div class="modal" id="seasonModal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2 class="modal-title" id="modalTitle">시즌 정보</h2>
+            <div class="modal-body" id="modalBody">
+                <div class="loading">시즌 정보를 불러오는 중...</div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 Netflix Clone. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
